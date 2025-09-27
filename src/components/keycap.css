@@ -1,0 +1,24 @@
+.keycap {
+  background-color: #ffd6e0; /* rosa pastel */
+  border: none;
+  border-radius: 12px;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #838383;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px #ffb6c1; /* sombra suave pastel */
+}
+
+.keycap:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #ffb6c1;
+  background-color: #ffb6c1;
+}
+
+/* Opcional: efecto hover */
+.keycap:hover {
+  background-color: #ffe0eb;
+}
+

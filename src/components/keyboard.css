@@ -1,0 +1,23 @@
+.keyboard {
+  display: flex;
+  flex-direction: column; /* cada fila debajo de la anterior */
+  gap: 12px; /* espacio entre filas */
+  padding: 20px;
+  background-color: #fce7f0; /* rosa pastel de fondo */
+  border-radius: 20px;
+  width: max-content;
+  margin: 0 auto; /* centra horizontalmente */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 8px; /* espacio entre teclas */
+}
+
+.space {
+  padding: 15px 120px;
+  text-align: center;
+}

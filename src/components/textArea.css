@@ -1,0 +1,30 @@
+.section-text-area {
+  width: 90%;
+  width: 650px;
+  margin: 10px auto;
+  padding: 25px;
+  background-color: #fff0f5; /* rosa pastel suave */
+  border: 2px solid #ffc0cb; /* borde rosa pastel */
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.text-area:focus {
+  border-color: #ffced5; /* borde más intenso al enfocar */
+  box-shadow: 0 0 8px rgba(255, 182, 193, 0.5); /* pequeño glow */outline: none; 
+}
+
+.text-area {
+  min-height: 400px;
+  max-height: 400px;
+  max-width: 600px;
+  min-width: 600px;
+  font-size: 20px;
+  font-family: "Poppins", sans-serif; /* Fuente redondeada y amigable */
+  color: #333; /* texto visible */
+  border: 2px solid #ffdfe4; /* borde rosa pastel */
+  padding: 15px;
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
